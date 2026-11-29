@@ -24,6 +24,12 @@ npm run check
 Formatting, lint (with accessibility rules), types and a production build. Netlify
 runs the same command before deploying.
 
+After a build, `npm run audit` opens the site in a headless browser and checks
+what a linter can't: WCAG 2.2 AA in light and dark, no sideways scrolling at
+320px, no third-party requests, and a skip link that works with visible focus.
+Run `npx playwright install chromium` once first. GitHub Actions runs `check`
+and `audit` on every pull request.
+
 `npm run typecheck` generates Next.js route types before checking TypeScript, so
 it works without first starting the development server or building the site.
 
@@ -54,6 +60,7 @@ src/
   components/   figure, section heading, intro, highlighter and SVG inliner
   content/      all copy
   figures/      hand-made SVG drawings
+scripts/        browser audit of the built site
 public/         favicon, link preview image, robots and sitemap
 AGENTS.md       rules for anyone (or any agent) changing the site
 DESIGN.md       type, colour and layout tokens

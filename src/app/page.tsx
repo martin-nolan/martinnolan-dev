@@ -17,7 +17,7 @@ export default function Home() {
     <>
       <header className="topbar">
         <div className="wrap topbar-inner">
-          <a className="monogram" href="#main" aria-label={`${site.name}, top of page`}>
+          <a className="monogram" href="#main" aria-label={`mn - ${site.name}, top of page`}>
             mn
           </a>
           <nav aria-label="Sections">

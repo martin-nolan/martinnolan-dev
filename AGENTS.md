@@ -35,6 +35,12 @@ npm run check
 
 Runs formatting, lint (including accessibility rules), type-checking and a production build. A change is not done until this passes. If you could not run it, say so rather than claiming it passed.
 
+```bash
+npm run audit
+```
+
+Run after a build. Checks the built page and the 404 in a real browser: WCAG 2.2 AA in both themes, no sideways scroll at 320px, no third-party requests and a working skip link. CI runs it on every pull request.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
